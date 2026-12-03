@@ -25,7 +25,8 @@ import {
   transportProject,
   insuranceProject,
   gitsync,
-  inventory,
+  fidiscan,
+  instituthaddadi,
   degree,
 } from "../assets";
 
@@ -152,7 +153,6 @@ const education = [
     school: "SupMTI",
     place: "Rabat",
     date: "2025 – 2026",
-    current: true,
     image: degree,
   },
   {
@@ -185,6 +185,32 @@ const languages = [
 ];
 
 const projects = [
+  {
+    name: "Fidiscan",
+    description:
+      "Plateforme de fidélité digitale pour Apple Wallet et Google Wallet : remplacez les cartes en carton perdues par une carte installée directement sur mobile via QR code, sans application à télécharger.",
+    tags: [
+      { name: "webapp", color: "blue-text-gradient" },
+      { name: "applewallet", color: "green-text-gradient" },
+      { name: "googlewallet", color: "pink-text-gradient" },
+    ],
+    image: fidiscan,
+    live_url: "https://fidiscan.com/",
+    source_code_link: null,
+  },
+  {
+    name: "Institut Haddadi",
+    description:
+      "Plateforme de gestion pour centres de soutien scolaire avec module e-learning : suivi des cours en ligne, gestion des absences et espace connecté pour les parents.",
+    tags: [
+      { name: "elearning", color: "blue-text-gradient" },
+      { name: "gestion", color: "green-text-gradient" },
+      { name: "suiviparents", color: "pink-text-gradient" },
+    ],
+    image: instituthaddadi,
+    live_url: "https://instituthaddadi.com/",
+    source_code_link: null,
+  },
   {
     name: "ERP Laravel / React",
     description:
@@ -244,19 +270,6 @@ const projects = [
     ],
     image: gitsync,
     source_code_link: "https://github.com/ErradiAbderrahmnan99/GitSync-Hub",
-  },
-  {
-    name: "Inventory Management System",
-    description:
-      "Système de gestion de stock (open-source) en Laravel 10 + MySQL : suivi des articles, ventes et achats, avec tableaux de bord par rôle (admin, manager, staff).",
-    tags: [
-      { name: "laravel", color: "blue-text-gradient" },
-      { name: "mysql", color: "green-text-gradient" },
-      { name: "tailwind", color: "pink-text-gradient" },
-    ],
-    image: inventory,
-    source_code_link:
-      "https://github.com/ErradiAbderrahmnan99/inventory-management",
   },
 ];
 

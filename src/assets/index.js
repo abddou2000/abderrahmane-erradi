@@ -37,6 +37,8 @@ import transportProject from "./projects/transport.svg";
 import insuranceProject from "./projects/insurance.svg";
 import gitsync from "./projects/gitsync.svg";
 import inventory from "./projects/inventory.svg";
+import fidiscan from "./projects/fidiscan.jpg";
+import instituthaddadi from "./projects/instituthaddadi.jpg";
 
 export {
   logo,
@@ -75,4 +77,6 @@ export {
   insuranceProject,
   gitsync,
   inventory,
+  fidiscan,
+  instituthaddadi,
 };
