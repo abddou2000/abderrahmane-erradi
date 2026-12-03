@@ -27,6 +27,7 @@ import {
   gitsync,
   fidiscan,
   instituthaddadi,
+  riadelhabib,
   degree,
 } from "../assets";
 
@@ -186,32 +187,6 @@ const languages = [
 
 const projects = [
   {
-    name: "Fidiscan",
-    description:
-      "Plateforme de fidélité digitale pour Apple Wallet et Google Wallet : remplacez les cartes en carton perdues par une carte installée directement sur mobile via QR code, sans application à télécharger.",
-    tags: [
-      { name: "webapp", color: "blue-text-gradient" },
-      { name: "applewallet", color: "green-text-gradient" },
-      { name: "googlewallet", color: "pink-text-gradient" },
-    ],
-    image: fidiscan,
-    live_url: "https://fidiscan.com/",
-    source_code_link: null,
-  },
-  {
-    name: "Institut Haddadi",
-    description:
-      "Plateforme de gestion pour centres de soutien scolaire avec module e-learning : suivi des cours en ligne, gestion des absences et espace connecté pour les parents.",
-    tags: [
-      { name: "elearning", color: "blue-text-gradient" },
-      { name: "gestion", color: "green-text-gradient" },
-      { name: "suiviparents", color: "pink-text-gradient" },
-    ],
-    image: instituthaddadi,
-    live_url: "https://instituthaddadi.com/",
-    source_code_link: null,
-  },
-  {
     name: "ERP Laravel / React",
     description:
       "Solution ERP complète développée chez Integral Progress Technology : stock, finance, SMQ, banque, règlements, ventes, achats et transport. Modules ventes, règlements, factures et stock, requêtes MySQL / SQL Server optimisées.",
@@ -257,6 +232,45 @@ const projects = [
       { name: "php", color: "pink-text-gradient" },
     ],
     image: insuranceProject,
+    source_code_link: null,
+  },
+  {
+    name: "Fidiscan",
+    description:
+      "Plateforme de fidélité digitale pour Apple Wallet et Google Wallet : remplacez les cartes en carton perdues par une carte installée directement sur mobile via QR code, sans application à télécharger.",
+    tags: [
+      { name: "webapp", color: "blue-text-gradient" },
+      { name: "applewallet", color: "green-text-gradient" },
+      { name: "googlewallet", color: "pink-text-gradient" },
+    ],
+    image: fidiscan,
+    live_url: "https://fidiscan.com/",
+    source_code_link: null,
+  },
+  {
+    name: "Institut Haddadi",
+    description:
+      "Plateforme de gestion pour centres de soutien scolaire avec module e-learning : suivi des cours en ligne, gestion des absences et espace connecté pour les parents.",
+    tags: [
+      { name: "elearning", color: "blue-text-gradient" },
+      { name: "gestion", color: "green-text-gradient" },
+      { name: "suiviparents", color: "pink-text-gradient" },
+    ],
+    image: instituthaddadi,
+    live_url: "https://instituthaddadi.com/",
+    source_code_link: null,
+  },
+  {
+    name: "Riad El Habib",
+    description:
+      "Site web vitrine et de réservation pour un riad traditionnel au cœur de Marrakech : présentation des chambres, galerie, contact direct et prise de réservation en ligne.",
+    tags: [
+      { name: "webapp", color: "blue-text-gradient" },
+      { name: "reservation", color: "green-text-gradient" },
+      { name: "hospitality", color: "pink-text-gradient" },
+    ],
+    image: riadelhabib,
+    live_url: "https://riadelhabibmarrakech.com/",
     source_code_link: null,
   },
   {

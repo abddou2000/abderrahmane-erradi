@@ -39,6 +39,7 @@ import gitsync from "./projects/gitsync.svg";
 import inventory from "./projects/inventory.svg";
 import fidiscan from "./projects/fidiscan.jpg";
 import instituthaddadi from "./projects/instituthaddadi.jpg";
+import riadelhabib from "./projects/riadelhabib.jpg";
 
 export {
   logo,
@@ -79,4 +80,5 @@ export {
   inventory,
   fidiscan,
   instituthaddadi,
+  riadelhabib,
 };
