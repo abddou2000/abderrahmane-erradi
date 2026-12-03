@@ -40,6 +40,8 @@ import inventory from "./projects/inventory.svg";
 import fidiscan from "./projects/fidiscan.jpg";
 import instituthaddadi from "./projects/instituthaddadi.jpg";
 import riadelhabib from "./projects/riadelhabib.jpg";
+import skyflowork from "./projects/skyflowork.jpg";
+import skyfloworkRiad from "./projects/skyflowork-riad.jpg";
 
 export {
   logo,
@@ -81,4 +83,6 @@ export {
   fidiscan,
   instituthaddadi,
   riadelhabib,
+  skyflowork,
+  skyfloworkRiad,
 };

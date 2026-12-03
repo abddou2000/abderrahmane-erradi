@@ -28,6 +28,8 @@ import {
   fidiscan,
   instituthaddadi,
   riadelhabib,
+  skyflowork,
+  skyfloworkRiad,
   degree,
 } from "../assets";
 
@@ -271,6 +273,32 @@ const projects = [
     ],
     image: riadelhabib,
     live_url: "https://riadelhabibmarrakech.com/",
+    source_code_link: null,
+  },
+  {
+    name: "Skyflowork",
+    description:
+      "Agence et plateforme digitale accompagnant les entreprises marocaines du papier au digital : logiciels métier sur mesure, sites vitrines, e-commerce et référencement.",
+    tags: [
+      { name: "webapp", color: "blue-text-gradient" },
+      { name: "surmesure", color: "green-text-gradient" },
+      { name: "ecommerce", color: "pink-text-gradient" },
+    ],
+    image: skyflowork,
+    live_url: "https://skyflowork.com/",
+    source_code_link: null,
+  },
+  {
+    name: "Skyflowork · Riads",
+    description:
+      "Solution de sites web dédiée aux riads, maisons d'hôtes et auberges de la médina à Marrakech : présentation des chambres, tarifs et réservation directe sur WhatsApp.",
+    tags: [
+      { name: "hospitality", color: "blue-text-gradient" },
+      { name: "webapp", color: "green-text-gradient" },
+      { name: "whatsapp", color: "pink-text-gradient" },
+    ],
+    image: skyfloworkRiad,
+    live_url: "https://riad.skyflowork.com/",
     source_code_link: null,
   },
   {
